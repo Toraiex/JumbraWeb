@@ -1,0 +1,14 @@
+:root {
+  --shop-blue: #205795;
+  --shop-deep: #163d69;
+  --shop-ink: #19354f;
+  --shop-muted: #506577;
+  --shop-ice: #eaf4fb;
+  --shop-mist: #f6fafe;
+  --shop-border: #cfdfea;
+  --shop-pink: #db7881;
+  --shop-berry: #a84256;
+  --shop-blush: #fff0f2;
+}
+.shop-logo {display:block;width:156px;max-width:100%;height:auto}
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:var(--shop-mist);color:var(--shop-ink);font-family:"Leelawadee UI",Tahoma,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed}a{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--shop-blue);outline-offset:3px}.ui-button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:42px;padding:.5rem 1rem;border:1px solid transparent;border-radius:.65rem;font-weight:600}.ui-primary{background:var(--shop-blue);color:white}.ui-secondary{background:var(--shop-ice);color:var(--shop-deep)}.ui-outline{border-color:var(--shop-border);background:white;color:var(--shop-deep)}.ui-danger{background:#a43726;color:white}.ui-ghost,.ui-link{background:transparent;color:inherit}.ui-small{min-height:34px}.ui-large{min-height:48px}.ui-icon{padding:.4rem;aspect-ratio:1}.ui-button:disabled{opacity:.55}

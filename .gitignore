@@ -1,0 +1,7 @@
+.env
+.local/
+web/node_modules/
+web/.next/
+web/test-results/
+web/playwright-report/
+api/*.exe

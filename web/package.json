@@ -1,0 +1,8 @@
+{
+  "name": "jumba-menu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev": "next dev --webpack", "build": "next build --webpack", "start": "next start", "test:e2e": "playwright test"},
+  "dependencies": {"next":"^16.2.0","react":"^19.2.0","react-dom":"^19.2.0","qrcode":"^1.5.4","lucide-react":"^0.563.0","@radix-ui/react-slot":"^1.2.3","class-variance-authority":"^0.7.1"},
+  "devDependencies": {"@playwright/test":"^1.56.1"}
+}

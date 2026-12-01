@@ -1,0 +1,1013 @@
+{
+  "items": [
+    {
+      "id": "leng",
+      "name": "ต้มเล้ง",
+      "category": "savory",
+      "price": 69,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "wings",
+      "name": "ปีกไก่ทอด",
+      "category": "savory",
+      "price": 60,
+      "groups": [],
+      "requires": [
+        "chicken"
+      ]
+    },
+    {
+      "id": "tendon",
+      "name": "เอ็นไก่ทอด",
+      "category": "savory",
+      "price": 60,
+      "groups": [],
+      "requires": [
+        "chicken"
+      ]
+    },
+    {
+      "id": "pork-roll",
+      "name": "หมูยอทอด",
+      "category": "savory",
+      "price": 40,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "fries",
+      "name": "เฟรนช์ฟรายส์",
+      "category": "savory",
+      "price": 50,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "porridge",
+      "name": "ข้าวต้มหมูทรงเครื่อง",
+      "category": "savory",
+      "price": 40,
+      "groups": [],
+      "requires": [
+        "pork"
+      ]
+    },
+    {
+      "id": "morning-glory",
+      "name": "ข้าวผัดผักบุ้ง",
+      "category": "savory",
+      "price": 40,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "rice",
+      "name": "ข้าวเปล่า",
+      "category": "savory",
+      "price": 10,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "omelet-rice",
+      "name": "ข้าวไข่เจียว",
+      "category": "savory",
+      "price": 35,
+      "groups": [],
+      "requires": [
+        "egg"
+      ]
+    },
+    {
+      "id": "pork-omelet",
+      "name": "ข้าวไข่เจียวหมูสับ",
+      "category": "savory",
+      "price": 45,
+      "groups": [],
+      "requires": [
+        "egg",
+        "minced-pork"
+      ]
+    },
+    {
+      "id": "fried-egg",
+      "name": "ไข่ดาว",
+      "category": "savory",
+      "price": 10,
+      "groups": [],
+      "requires": [
+        "egg"
+      ]
+    },
+    {
+      "id": "omelet",
+      "name": "ไข่เจียว",
+      "category": "savory",
+      "price": 15,
+      "groups": [],
+      "requires": [
+        "egg"
+      ]
+    },
+    {
+      "id": "basil-pork",
+      "name": "ข้าวกะเพราหมูสับ",
+      "category": "savory",
+      "price": 50,
+      "groups": [],
+      "requires": [
+        "minced-pork"
+      ]
+    },
+    {
+      "id": "basil-chicken",
+      "name": "ข้าวกะเพราไก่",
+      "category": "savory",
+      "price": 50,
+      "groups": [],
+      "requires": [
+        "chicken"
+      ]
+    },
+    {
+      "id": "pork-noodles",
+      "name": "มาม่าหมูสับ",
+      "category": "savory",
+      "price": 50,
+      "groups": [],
+      "requires": [
+        "minced-pork"
+      ]
+    },
+    {
+      "id": "suki-meat",
+      "name": "สุกี้ หมู / ไก่",
+      "category": "savory",
+      "price": 50,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "pork",
+            "chicken"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "suki-seafood",
+      "name": "สุกี้ กุ้ง / หมึก",
+      "category": "savory",
+      "price": 60,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "shrimp",
+            "squid"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "garlic-meat",
+      "name": "ผัดกระเทียม หมู / ไก่",
+      "category": "savory",
+      "price": 50,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "pork",
+            "chicken"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "garlic-seafood",
+      "name": "ผัดกระเทียม กุ้ง / หมึก",
+      "category": "savory",
+      "price": 60,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "shrimp",
+            "squid"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "curry-seafood",
+      "name": "ผัดผงกะหรี่ กุ้ง / หมึก",
+      "category": "savory",
+      "price": 70,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "shrimp",
+            "squid"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "basil-seafood",
+      "name": "ข้าวกะเพรา กุ้ง / หมึก",
+      "category": "savory",
+      "price": 60,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "shrimp",
+            "squid"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "noodles-meat",
+      "name": "ผัดมาม่า หมู / ไก่",
+      "category": "savory",
+      "price": 50,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "pork",
+            "chicken"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "noodles-seafood",
+      "name": "ผัดมาม่า กุ้ง / หมึก",
+      "category": "savory",
+      "price": 60,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "shrimp",
+            "squid"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "fried-rice-meat",
+      "name": "ข้าวผัด หมู / ไก่",
+      "category": "savory",
+      "price": 50,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "pork",
+            "chicken"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "fried-rice-seafood",
+      "name": "ข้าวผัด กุ้ง / หมึก",
+      "category": "savory",
+      "price": 60,
+      "groups": [
+        {
+          "name": "เลือกเนื้อสัตว์",
+          "options": [
+            "shrimp",
+            "squid"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "milk",
+      "name": "นมสดนิวซีแลนด์",
+      "category": "drink",
+      "price": 40,
+      "groups": [
+        {
+          "name": "ระดับความเข้ม",
+          "options": [
+            "strength-0",
+            "strength-1",
+            "strength-2"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "cocoa",
+      "name": "ดาร์กโกโก้",
+      "category": "drink",
+      "price": 45,
+      "groups": [
+        {
+          "name": "ระดับความเข้ม",
+          "options": [
+            "strength-0",
+            "strength-1",
+            "strength-2"
+          ],
+          "min": 1,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-1",
+      "name": "คามิกาเซ่ (สีม่วง)",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-2",
+      "name": "แมงโก้มาร์ตินี่",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-3",
+      "name": "ไหมไท",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-4",
+      "name": "ยากูซ่า",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-5",
+      "name": "กรีนเดวิล",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-6",
+      "name": "ซัมเมอร์คิส",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-7",
+      "name": "บลูฮาวาย",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-8",
+      "name": "สองรัก",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-9",
+      "name": "โฮโนลูลู",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-10",
+      "name": "Sex on the Beach",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-11",
+      "name": "Screwdrive",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "blend-12",
+      "name": "Pina Colada",
+      "category": "drink",
+      "price": 89,
+      "groups": [
+        {
+          "name": "ความเข้มเพิ่มเติม",
+          "options": [
+            "boost"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "jumba",
+      "name": "จ้ำบ๊ะ",
+      "category": "dessert",
+      "price": 40,
+      "groups": [
+        {
+          "name": "ท็อปปิ้ง",
+          "options": [
+            "topping-0",
+            "topping-1",
+            "topping-2",
+            "topping-3",
+            "topping-4",
+            "topping-5",
+            "topping-6",
+            "topping-7",
+            "topping-8",
+            "topping-9",
+            "topping-10",
+            "topping-11",
+            "topping-12",
+            "topping-13",
+            "topping-14",
+            "topping-15",
+            "topping-16",
+            "topping-17",
+            "topping-18",
+            "topping-19",
+            "topping-20",
+            "topping-21",
+            "topping-22",
+            "topping-23",
+            "topping-24",
+            "topping-25"
+          ],
+          "min": 0,
+          "max": 26,
+          "included": 3,
+          "extra": 5
+        },
+        {
+          "name": "น้ำราด",
+          "options": [
+            "syrup-0",
+            "syrup-1",
+            "syrup-2",
+            "syrup-3",
+            "syrup-4",
+            "syrup-5",
+            "syrup-6",
+            "syrup-7",
+            "syrup-8",
+            "syrup-9"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        },
+        {
+          "name": "เพิ่มเติม",
+          "options": [
+            "extra-milk"
+          ],
+          "min": 0,
+          "max": 1,
+          "included": 1,
+          "extra": 0
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "coconut-icecream",
+      "name": "ไอศกรีมกะทิ",
+      "category": "dessert",
+      "price": 40,
+      "groups": [
+        {
+          "name": "ท็อปปิ้ง",
+          "options": [
+            "topping-0",
+            "topping-1",
+            "topping-2",
+            "topping-3",
+            "topping-4",
+            "topping-5",
+            "topping-6",
+            "topping-7",
+            "topping-8",
+            "topping-9",
+            "topping-10",
+            "topping-11",
+            "topping-12",
+            "topping-13",
+            "topping-14",
+            "topping-15",
+            "topping-16",
+            "topping-17",
+            "topping-18",
+            "topping-19",
+            "topping-20",
+            "topping-21",
+            "topping-22",
+            "topping-23",
+            "topping-24",
+            "topping-25"
+          ],
+          "min": 0,
+          "max": 26,
+          "included": 3,
+          "extra": 5
+        }
+      ],
+      "requires": []
+    },
+    {
+      "id": "toast-0",
+      "name": "ขนมปังปิ้งเนยนม",
+      "category": "dessert",
+      "price": 20,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "toast-1",
+      "name": "ขนมปังปิ้งเนยนม น้ำตาล",
+      "category": "dessert",
+      "price": 20,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "toast-2",
+      "name": "ขนมปังปิ้งเนยนม ปาปริกา",
+      "category": "dessert",
+      "price": 20,
+      "groups": [],
+      "requires": []
+    },
+    {
+      "id": "toast-3",
+      "name": "ขนมปังปิ้งเนยนม คอนเฟลก",
+      "category": "dessert",
+      "price": 25,
+      "groups": [],
+      "requires": [
+        "topping-11"
+      ]
+    },
+    {
+      "id": "toast-4",
+      "name": "ขนมปังปิ้งเนยนม KoKo Crunch",
+      "category": "dessert",
+      "price": 25,
+      "groups": [],
+      "requires": [
+        "topping-12"
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": "pork",
+      "name": "หมู",
+      "price": 0
+    },
+    {
+      "id": "chicken",
+      "name": "ไก่",
+      "price": 0
+    },
+    {
+      "id": "shrimp",
+      "name": "กุ้ง",
+      "price": 0
+    },
+    {
+      "id": "squid",
+      "name": "หมึก",
+      "price": 0
+    },
+    {
+      "id": "egg",
+      "name": "ไข่",
+      "price": 0
+    },
+    {
+      "id": "minced-pork",
+      "name": "หมูสับ",
+      "price": 0
+    },
+    {
+      "id": "strength-0",
+      "name": "อ่อน",
+      "price": 0
+    },
+    {
+      "id": "strength-1",
+      "name": "เข้มข้น",
+      "price": 0
+    },
+    {
+      "id": "strength-2",
+      "name": "โคตรเข้ม",
+      "price": 0
+    },
+    {
+      "id": "boost",
+      "name": "เพิ่มความเข้ม",
+      "price": 15
+    },
+    {
+      "id": "topping-0",
+      "name": "ลูกชิด",
+      "price": 0
+    },
+    {
+      "id": "topping-1",
+      "name": "มันเชื่อม",
+      "price": 0
+    },
+    {
+      "id": "topping-2",
+      "name": "เผือกเชื่อม",
+      "price": 0
+    },
+    {
+      "id": "topping-3",
+      "name": "ถั่วแดง",
+      "price": 0
+    },
+    {
+      "id": "topping-4",
+      "name": "เฉาก๊วย",
+      "price": 0
+    },
+    {
+      "id": "topping-5",
+      "name": "รากบัวเชื่อม",
+      "price": 0
+    },
+    {
+      "id": "topping-6",
+      "name": "สับปะรดเชื่อม",
+      "price": 0
+    },
+    {
+      "id": "topping-7",
+      "name": "พุทราจีน",
+      "price": 0
+    },
+    {
+      "id": "topping-8",
+      "name": "ฟักทองเชื่อม",
+      "price": 0
+    },
+    {
+      "id": "topping-9",
+      "name": "วุ้นมะพร้าวเขียว",
+      "price": 0
+    },
+    {
+      "id": "topping-10",
+      "name": "วุ้นมะพร้าวแดง",
+      "price": 0
+    },
+    {
+      "id": "topping-11",
+      "name": "คอนเฟลก",
+      "price": 0
+    },
+    {
+      "id": "topping-12",
+      "name": "KoKo Crunch",
+      "price": 0
+    },
+    {
+      "id": "topping-13",
+      "name": "ขนมปัง",
+      "price": 0
+    },
+    {
+      "id": "topping-14",
+      "name": "ปีโป้",
+      "price": 0
+    },
+    {
+      "id": "topping-15",
+      "name": "ทับทิมกรอบ",
+      "price": 0
+    },
+    {
+      "id": "topping-16",
+      "name": "บุกบราวน์ชูการ์",
+      "price": 0
+    },
+    {
+      "id": "topping-17",
+      "name": "เยลลี่",
+      "price": 0
+    },
+    {
+      "id": "topping-18",
+      "name": "วาฟเฟิล",
+      "price": 0
+    },
+    {
+      "id": "topping-19",
+      "name": "ฟรุตสลัด",
+      "price": 0
+    },
+    {
+      "id": "topping-20",
+      "name": "คุกกี้&ครีม",
+      "price": 0
+    },
+    {
+      "id": "topping-21",
+      "name": "บราวนี่",
+      "price": 0
+    },
+    {
+      "id": "topping-22",
+      "name": "อะโวคาโด",
+      "price": 0
+    },
+    {
+      "id": "topping-23",
+      "name": "แคนตาลูป",
+      "price": 0
+    },
+    {
+      "id": "topping-24",
+      "name": "ข้าวโพด",
+      "price": 0
+    },
+    {
+      "id": "topping-25",
+      "name": "สตรอเบอร์รี่",
+      "price": 0
+    },
+    {
+      "id": "syrup-0",
+      "name": "สตรอเบอร์รี่",
+      "price": 0
+    },
+    {
+      "id": "syrup-1",
+      "name": "ลิ้นจี่",
+      "price": 0
+    },
+    {
+      "id": "syrup-2",
+      "name": "ส้ม",
+      "price": 0
+    },
+    {
+      "id": "syrup-3",
+      "name": "แอปเปิ้ล",
+      "price": 0
+    },
+    {
+      "id": "syrup-4",
+      "name": "สับปะรด",
+      "price": 0
+    },
+    {
+      "id": "syrup-5",
+      "name": "แคนตาลูป",
+      "price": 0
+    },
+    {
+      "id": "syrup-6",
+      "name": "มะพร้าว",
+      "price": 0
+    },
+    {
+      "id": "syrup-7",
+      "name": "กะทิ",
+      "price": 0
+    },
+    {
+      "id": "syrup-8",
+      "name": "น้ำแดง",
+      "price": 0
+    },
+    {
+      "id": "syrup-9",
+      "name": "โกโก้",
+      "price": 0
+    },
+    {
+      "id": "extra-milk",
+      "name": "นมสด",
+      "price": null
+    }
+  ]
+}
