@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
-    "api": { "root": "api", "runtime": "go" },
+    "api": { "root": "api", "runtime": "go", "entrypoint": "main.go" },
     "web": { "root": "web", "framework": "nextjs" }
   },
   "rewrites": [
